@@ -1,0 +1,3 @@
+<%@ page contentType="text/html; charset=UTF-8"
+         pageEncoding="UTF-8" %>
+<!doctype html><html><head><meta charset="utf-8"><link href="${pageContext.request.contextPath}/vendor/bootstrap/bootstrap.min.css" rel="stylesheet"><link href="${pageContext.request.contextPath}/css/app.css" rel="stylesheet"><title>Access denied</title></head><body><div class="container py-5 text-center"><h1>403</h1><h3>That area isn't available to your account.</h3><a class="btn btn-success mt-3" href="${pageContext.request.contextPath}/">Back home</a></div></body></html>
