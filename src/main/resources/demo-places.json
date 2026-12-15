@@ -1,0 +1,146 @@
+[
+  {
+    "id": "demo-dosa",
+    "displayName": {
+      "text": "Station Dosa House"
+    },
+    "formattedAddress": "Sector 2, Kharghar, Navi Mumbai",
+    "keywords": "restaurant south indian dosa vegetarian lunch",
+    "location": {
+      "latitude": 19.0281,
+      "longitude": 73.059
+    },
+    "rating": 4.6,
+    "userRatingCount": 24,
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "currentOpeningHours": {
+      "openNow": true
+    },
+    "servesVegetarianFood": true,
+    "regularOpeningHours": {
+      "weekdayDescriptions": [
+        "Sample schedule: daily, 10:00 AM to 9:00 PM"
+      ]
+    }
+  },
+  {
+    "id": "demo-cafe",
+    "displayName": {
+      "text": "Monsoon Bean Cafe"
+    },
+    "formattedAddress": "Sector 7, Kharghar, Navi Mumbai",
+    "keywords": "cafe coffee snacks",
+    "location": {
+      "latitude": 19.0355,
+      "longitude": 73.0679
+    },
+    "rating": 4.3,
+    "userRatingCount": 33,
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "currentOpeningHours": {
+      "openNow": true
+    },
+    "servesVegetarianFood": true,
+    "regularOpeningHours": {
+      "weekdayDescriptions": [
+        "Sample schedule: daily, 10:00 AM to 9:00 PM"
+      ]
+    }
+  },
+  {
+    "id": "demo-grill",
+    "displayName": {
+      "text": "Harbour Grill"
+    },
+    "formattedAddress": "Sector 10, Kharghar, Navi Mumbai",
+    "keywords": "restaurant grill dinner",
+    "location": {
+      "latitude": 19.0402,
+      "longitude": 73.073
+    },
+    "rating": 4.1,
+    "userRatingCount": 42,
+    "priceLevel": "PRICE_LEVEL_EXPENSIVE",
+    "currentOpeningHours": {
+      "openNow": false
+    },
+    "servesVegetarianFood": false,
+    "regularOpeningHours": {
+      "weekdayDescriptions": [
+        "Sample schedule: daily, 10:00 AM to 9:00 PM"
+      ]
+    }
+  },
+  {
+    "id": "demo-thali",
+    "displayName": {
+      "text": "Belapur Thali Kitchen"
+    },
+    "formattedAddress": "CBD Belapur, Navi Mumbai",
+    "keywords": "restaurant vegetarian thali lunch",
+    "location": {
+      "latitude": 19.023,
+      "longitude": 73.044
+    },
+    "rating": 4.5,
+    "userRatingCount": 51,
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "currentOpeningHours": {
+      "openNow": true
+    },
+    "servesVegetarianFood": true,
+    "regularOpeningHours": {
+      "weekdayDescriptions": [
+        "Sample schedule: daily, 10:00 AM to 9:00 PM"
+      ]
+    }
+  },
+  {
+    "id": "demo-bakery",
+    "displayName": {
+      "text": "Wakad Morning Bakery"
+    },
+    "formattedAddress": "Wakad, Pune",
+    "keywords": "cafe bakery coffee snacks",
+    "location": {
+      "latitude": 18.5987,
+      "longitude": 73.762
+    },
+    "rating": 3.8,
+    "userRatingCount": 60,
+    "priceLevel": "PRICE_LEVEL_INEXPENSIVE",
+    "currentOpeningHours": {
+      "openNow": false
+    },
+    "servesVegetarianFood": true,
+    "regularOpeningHours": {
+      "weekdayDescriptions": [
+        "Sample schedule: daily, 10:00 AM to 9:00 PM"
+      ]
+    }
+  },
+  {
+    "id": "demo-bistro",
+    "displayName": {
+      "text": "Wakad Garden Bistro"
+    },
+    "formattedAddress": "Wakad, Pune",
+    "keywords": "restaurant cafe lunch vegetarian",
+    "location": {
+      "latitude": 18.601,
+      "longitude": 73.767
+    },
+    "rating": 4.7,
+    "userRatingCount": 69,
+    "priceLevel": "PRICE_LEVEL_MODERATE",
+    "currentOpeningHours": {
+      "openNow": true
+    },
+    "servesVegetarianFood": true,
+    "regularOpeningHours": {
+      "weekdayDescriptions": [
+        "Sample schedule: daily, 10:00 AM to 9:00 PM"
+      ]
+    }
+  }
+]
