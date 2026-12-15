@@ -1,0 +1,3 @@
+<%@ page contentType="text/html; charset=UTF-8"
+         pageEncoding="UTF-8" %>
+<%@ taglib prefix="c" uri="jakarta.tags.core" %><!doctype html><html><head><meta charset="utf-8"><link href="${pageContext.request.contextPath}/vendor/bootstrap/bootstrap.min.css" rel="stylesheet"><link href="${pageContext.request.contextPath}/css/app.css" rel="stylesheet"><title>Provider error</title></head><body><div class="container py-5"><div class="alert alert-warning"><h4>We couldn't load those place details.</h4><p><c:out value="${error}"/></p><a href="${pageContext.request.contextPath}/user/search" class="btn btn-success">Back to search</a></div></div></body></html>
